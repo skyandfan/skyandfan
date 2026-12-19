@@ -1,4 +1,11 @@
 - 👋 Hi, I’m @skyandfan
+
+## Ship by Sunday
+
+[Ship by Sunday](https://findyou.cv/) is a free research site I work on for solo developers. Each build brief starts with a public request and links back to the original discussion.
+
+[Weekly research](https://findyou.cv/research) · [Recount the data in Node.js](./ship-by-sunday/) · [Try the JavaScript projects](https://findyou.cv/javascript-project-ideas)
+
 - 👀 I’m interested in ...
 - 🌱 I’m currently learning ...
 - 💞️ I’m looking to collaborate on ...
