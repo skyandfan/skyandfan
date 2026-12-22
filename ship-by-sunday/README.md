@@ -35,3 +35,7 @@ The script verifies the seven-day window, unique HTTPS source links and the form
 - A public request is evidence of a task. It does not establish a unique buyer, market size or willingness to pay.
 
 For spreadsheet analysis, use the [CSV download](https://findyou.cv/research/2026-12-18.csv). Later studies have their own dated links in the [RSS feed](https://findyou.cv/research.xml).
+
+## From a title match to a test
+
+Two people can mention the same file format and need opposite behavior. In [two audio requests](./audio/), one person wants two library entries to share a result. The other needs each recording measured separately. Run the examples to see how the distinction changes the test.
