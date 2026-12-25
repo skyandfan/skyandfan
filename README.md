@@ -2,7 +2,7 @@
 
 ## Ship by Sunday
 
-[Ship by Sunday](https://findyou.cv/) is a free research site I work on for solo developers. Each build brief starts with a public request and links back to the original discussion.
+[Ship by Sunday](https://findyou.cv/?utm_source=github&utm_medium=profile&utm_campaign=discover) is a free research site I work on for solo developers. Each build brief starts with a public request and links back to the original discussion.
 
 ### Weekend challenge: same answer, twice the work
 
@@ -12,7 +12,13 @@ Two movie libraries request the same audio stream. Both get the right loudness r
 
 Building your own version? Try changing the analysis version, then rolling it back.
 
-[Weekly research](https://findyou.cv/research) · [Recount the data in Node.js](./ship-by-sunday/) · [Try the JavaScript projects](https://findyou.cv/javascript-project-ideas)
+### Would you build a CSV tool based on 36 mentions?
+
+In the week ending December 18, 2026, 33 of the 36 CSV or TSV mentions in our sample came from GitHub. Remove that one source and you're down to three posts. Before building, check whether those people even need the same workflow.
+
+[Inspect the weekly sample](https://findyou.cv/research/2026-12-18?utm_source=github&utm_medium=profile&utm_campaign=csv_sample) or [rerun the count without GitHub](./ship-by-sunday/#run-the-check).
+
+[Weekly research](https://findyou.cv/research?utm_source=github&utm_medium=profile&utm_campaign=research) · [Recount the data in Node.js](./ship-by-sunday/) · [Try the JavaScript projects](https://findyou.cv/javascript-project-ideas?utm_source=github&utm_medium=profile&utm_campaign=examples)
 
 - 👀 I’m interested in ...
 - 🌱 I’m currently learning ...
